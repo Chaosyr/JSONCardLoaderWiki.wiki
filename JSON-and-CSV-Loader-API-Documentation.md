@@ -4,3 +4,5 @@ The below sections serve to document the support of each Version of JSONLoader, 
 ### [JSON Inscrybing](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/JSON-Inscrybing)
 
 ### [Artwork Form Support](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/Artwork-Form-Support)
+
+### [JSONLoaderV1 Support](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/JSONLoaderV1-Support)
