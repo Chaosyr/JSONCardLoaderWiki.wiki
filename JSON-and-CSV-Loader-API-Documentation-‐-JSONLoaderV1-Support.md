@@ -68,7 +68,7 @@ The following are all of the fields available for JSONLoaderV1 Cards and what th
 
 ###### TailData Object
 
-|        Key         | Description                                                                                                                                                                                                                                                                                 |   Tupe |
+|        Key         | Description                                                                                                                                                                                                                                                                                 |   Type |
 |:------------------:|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------:|
 |       `name`       | This represents the In-Code name of the card this card will leave in its old lane if Loose Tail triggers.                                                                                                                                                                                   | String |
 | `tailLostPortrait` | The Path to your cards Tail Lost Portrait, this is localized to your Plugins Folder. It's your job to keep it organized, do it as you would these 'JLDR' files. This must be a PNG File and must be a '114x94' image. This applies specifically when this card is struck and lost its tail. | String |
