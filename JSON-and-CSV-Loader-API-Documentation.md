@@ -6,3 +6,9 @@ The below sections serve to document the support of each Version of JSONLoader, 
 ### [Artwork Form Support](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/Artwork-Form-Support)
 
 ### [JSONLoaderV1 Support](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/JSONLoaderV1-Support)
+
+### JSONLoaderV2 Support
+
+### JSONLoaderV3 Support
+
+### CSVLoader Support
