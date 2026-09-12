@@ -4,7 +4,7 @@ With the API we offer some Configuration which you can find located in: `Chaosyr
 #### JSON Loading Origination Path
 This is effectively a CSV as a value. All values passed into it must be Paths using similar logic to that seen in the Artwork Form Support section of this README.
 
-By default, this value is set to: `Scripts, Plugins/Scripts` to make mods work without the User needing to configure this. But if you need more Paths just add them to the end of the CSV. 
+By default, this value is set to: `Scripts, Plugins/Scripts, Cards, Plugins/Cards` to make mods work without the User needing to configure this. But if you need more Paths just add them to the end of the CSV.
 
 These paths are Relative to your mods specific folder under the `plugins` folder, well more so any mod specific folder under the `plugins` folder but yes.
 
@@ -32,3 +32,6 @@ When this value is set to `true` the API will output some Additional Information
 
 #### Show Summary Information
 When this value is set to `true` when the API is validating Item's against their related Schema's, it will print the description of those properties as well. Again both to the Console and Log File.
+
+### Recursively Scan At Plugin Level
+Compatibility mode that makes the File Finder recursively scan from the Plugin Level rather than from the specified Path's levels in their respective configs.
