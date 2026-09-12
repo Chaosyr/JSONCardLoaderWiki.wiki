@@ -3,3 +3,4 @@
 * [Tools](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/Tools)
 * [JSON and CSV Loader API Documentation](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/JSON-and-CSV-Loader-API-Documentation)
 * [JSON and CSV Loader Maintainer Documentation](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/JSON-and-CSV-Loader-Maintainer-Documentation)
+* [Vanilla Card Names](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/Vanilla-Card-Names)
