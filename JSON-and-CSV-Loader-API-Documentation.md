@@ -15,6 +15,8 @@ The below sections serve to document the support of each Version of JSONLoader, 
 
 ### JSONLoaderV3 Support
 
+### ConfigilsV1 Support
+
 ### CSVLoader Support
 
 ### [Configuration](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/JSON-and-CSV-Loader-API-Documentation-%E2%80%90-Configuration)
