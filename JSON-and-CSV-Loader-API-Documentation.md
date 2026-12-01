@@ -9,6 +9,8 @@ The below sections serve to document the support of each Version of JSONLoader, 
 
 ### [The Extension Properties System](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/JSON-and-CSV-Loader-API-Documentation-%E2%80%90-The-Extension-Properties-System)
 
+### [The Translatables System](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/JSON-and-CSV-Loader-API-Documentation-%E2%80%90-The-Translatables-System)
+
 ### [JSONLoaderV1 Support](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/JSON-and-CSV-Loader-API-Documentation-%E2%80%90-JSONLoaderV1-Support)
 
 ### [JSONLoaderV2 Support](https://github.com/Chaosyr/JSONCardLoaderWiki/wiki/JSON-and-CSV-Loader-API-Documentation-%E2%80%90-JSONLoaderV2-Support)
